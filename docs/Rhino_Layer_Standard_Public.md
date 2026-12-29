@@ -1,6 +1,6 @@
 # Rhino Layer Management Standard for Architecture & Spatial Design
 
-Developed by **INF. STUDIO × Archintera**  
+Developed by **INF. STUDIO × ARXINTERA**  
 Version: 1.0 Public Draft  
 License: MIT
 
@@ -332,4 +332,4 @@ After running the script, save the empty Rhino file as a reusable studio or proj
 
 ## 10. Credits
 
-This public standard was developed by **INF. STUDIO × Archintera** as a practical resource for architecture and spatial design workflows.
+This public standard was developed by **INF. STUDIO × ARXINTERA** as a practical resource for architecture and spatial design workflows.
