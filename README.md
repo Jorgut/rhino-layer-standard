@@ -6,7 +6,7 @@
 
 A practical Rhino layer management standard for architecture, interior design, exhibition design, and spatial interaction projects.
 
-Developed by **INF. STUDIO × Archintera** as a public-facing workflow template for small studios, independent designers, and multidisciplinary teams working across **Rhino, CAD, Enscape, D5 Render, Twinmotion, Blender, and Unity**.
+Developed by **INF. STUDIO × ARXINTERA** as a public-facing workflow template for small studios, independent designers, and multidisciplinary teams working across **Rhino, CAD, Enscape, D5 Render, Twinmotion, Blender, and Unity**.
 
 ---
 
@@ -173,6 +173,6 @@ Released under the **MIT License**.
 
 ## Credits
 
-Created and maintained by **INF. STUDIO × Archintera**.
+Created and maintained by **INF. STUDIO × ARXINTERA**.
 
 If you adapt this standard for your own practice, attribution is appreciated.
